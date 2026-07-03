@@ -1,0 +1,21 @@
+schema: spec-driven
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+context: |
+  Tech stack: TypeScript, React, Vite, Tailwind CSS, shadcn/ui, zustand, react-resizable-panels, lucide-react.
+  Every change MUST include unit tests and all tests MUST pass before the change is considered complete.
+  Every change MUST start a dev server and perform a manual smoke test in the browser before the change is considered complete.
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+rules:
+  proposal:
+    - Always list the required tests and manual smoke test as part of the impact/verification section
+  design:
+    - Include how unit tests will verify the change
+    - Include how the manual smoke test will be performed
+  tasks:
+    - Always include a task to add/update unit tests and ensure they pass
+    - Always include a task to start the dev server and perform a manual smoke test
